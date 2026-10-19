@@ -17,17 +17,10 @@ const projectData: ProjectItem[] = [
   },
   {
     id: "2",
-    title: "Web3 NFT & Token Showcase",
-    category: "Web3",
-    image: "/Web3.webp",
-    liveUrl: "https://github.com/ResyinRVH",
-  },
-  {
-    id: "3",
-    title: "Web3 NFT & Token Showcase",
-    category: "Web3",
-    image: "/Web3.webp",
-    liveUrl: "https://github.com/ResyinRVH",
+    title: "Aura Roast & Brew Coffee",
+    category: "Landing Page",
+    image: "/aura-roast.webp",
+    liveUrl: "https://aura-roast-coffee.vercel.app/",
   },
 ];
 
