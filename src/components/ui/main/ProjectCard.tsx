@@ -2,11 +2,13 @@ import React from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/main/Button";
+import {Badge} from "@/components/ui/badge";
 
 export interface ProjectItem {
     id: string;
     title: string;
     category: "Saas" | "E-Commerce" | "Landing Page" | "Web3" | "Dashboard";
+    badge?: string[];
     image: string;
     link?: string;
     liveUrl?: string;
@@ -37,6 +39,18 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                     <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-[#E5E800] transition-colors line-clamp-1">
                         {project.title}
                     </h3>
+                    {project.badge && (
+                        <div className="flex flex-wrap gap-2 mt-2">
+                            {project.badge.map((skill) => (
+                                <Badge
+                                    key={skill}
+                                    variant="secondary"
+                                >
+                                    {skill}
+                                </Badge>
+                            ))}
+                        </div>
+                    )}
                 </div>
 
                 <Button
