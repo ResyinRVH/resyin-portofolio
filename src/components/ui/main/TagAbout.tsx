@@ -10,6 +10,7 @@ import {
 } from "react-icons/si";
 import { FaCss3Alt, FaHtml5 } from "react-icons/fa";
 import { BsJavascript } from "react-icons/bs";
+import { Badge } from "@/components/ui/badge";
 
 const techStack = [
   { name: "HTML", icon: FaHtml5, color: "text-[#E44D26]" },
@@ -32,13 +33,13 @@ export const TagAbout: React.FC<TagAboutProps> = ({ className = "" }) => {
       {techStack.map((tech) => {
         const Icon = tech.icon;
         return (
-          <div
+          <Badge
             key={tech.name}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#141518] text-neutral-200 border border-white/10 hover:border-white/25 hover:bg-[#1c1e24] hover:text-white transition-all duration-300"
+            className="text-xs bg-white/10 text-white px-5 py-3"
           >
             <Icon className={`w-4 h-4 sm:w-5 sm:h-5 ${tech.color} shrink-0`} />
             <span>{tech.name}</span>
-          </div>
+          </Badge>
         );
       })}
     </div>
