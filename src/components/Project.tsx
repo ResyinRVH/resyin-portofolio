@@ -22,6 +22,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import Image from "next/image";
 
 const categories = [
   "All",
@@ -230,7 +231,7 @@ export const Projects: React.FC = () => {
                 className="transform-gpu will-change-[transform,opacity]"
               >
                 <Card className="flex flex-col h-full overflow-hidden">
-                  <img
+                  <Image
                     src={project.image}
                     alt="Project Image"
                     fetchPriority="high"
