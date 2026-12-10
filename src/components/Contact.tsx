@@ -58,14 +58,13 @@ export const Contact: React.FC = () => {
                     <div className="relative z-10 rounded-[23px] bg-[#121316]/95 p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8 border border-white/5">
                         <div className="text-center md:text-left max-w-xl">
                             <h3 className="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
-                                <span>Get Ready & </span>
+                                <span>Let&apos;s Build </span>
                                 <span className="bg-gradient-to-r from-[#72cf24] to-[#E5E800] bg-clip-text text-transparent">
-                                    Start Now
+                                    Something Great
                                 </span>
                             </h3>
                             <p className="text-neutral-400 text-sm sm:text-base leading-relaxed">
-                                Have a project idea, need high performance web development, or
-                                just want to say hi? Let&apos;s build something exceptional together
+                                Building modern web products and looking for a frontend engineer who cares about performance and clean UX? Let&apos;s talk about how I can contribute to your team
                             </p>
                         </div>
 
@@ -76,7 +75,7 @@ export const Contact: React.FC = () => {
                         >
                             <Button
                                 onClick={() => window.open("mailto:resyin9b@gmail.com", "_blank")}
-                                className="bg-[#E5E800] text-black hover:bg-[#85e236] px-5"
+                                className="bg-[#E5E800] text-black hover:bg-[#85e236] p-7 text-2xl "
                             >
                                 <span>Say Hello</span>
                                 <ArrowUpRight className="w-4 h-4 stroke-[2.5] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 active:translate-x-0.5 active:-translate-y-0.5" />
