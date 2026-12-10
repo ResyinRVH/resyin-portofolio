@@ -1,12 +1,12 @@
 import React from "react";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
-import { Button } from "@/ui/Button";
+import { Button } from "@/components/ui/main/Button";
 
 export interface ProjectItem {
     id: string;
     title: string;
-    category: "Saas" | "Landing Page" | "Web3" | "Dashboard";
+    category: "Saas" | "E-Commerce" | "Landing Page" | "Web3" | "Dashboard";
     image: string;
     link?: string;
     liveUrl?: string;
@@ -27,7 +27,6 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-contain transition-transform duration-500 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             </div>
 
             <div className="flex items-center justify-between gap-3 px-4 pb-4">

@@ -3,8 +3,8 @@
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Tag } from "@/ui/TagService";
-import { Button } from "@/ui/Button";
+import { Tag } from "@/components/ui/main/TagService";
+import { Button } from "@/components/ui/main/Button";
 
 export interface ServiceItem {
   id: string;

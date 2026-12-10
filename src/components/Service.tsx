@@ -2,50 +2,43 @@
 
 import React, { useState } from "react";
 import { motion, type Variants } from "framer-motion";
-import { ServiceCard, ServiceItem } from "@/ui/ServiceCard";
+import { ServiceCard, ServiceItem } from "@/components/ui/main/ServiceCard";
 
 const serviceData: ServiceItem[] = [
   {
     id: "01.",
-    title: "Custom Web Application & SaaS",
-    tags: ["React / Next.js", "State Management", "REST / GraphQL API", "Admin Dashboard"],
+    title: "Scalable Component Architecture & Design Systems",
+    tags: ["React","Nextjs", "TypeScript", "Tailwind CSS"],
     description:
-      "Building high performance, scalable, and interactive web applications (such as admin dashboards, POS systems, or SaaS platforms) using Next.js and React",
+      "Architecting modular, type safe UI component libraries that ensure visual consistency and maintainability across growing codebases. Focused on predictable state management, reusable design tokens, and strict TypeScript contracts to accelerate team development.",
   },
   {
     id: "02.",
-    title: "Landing Page & Company Profile",
-    tags: ["High Conversion", "Responsive Design", "Modern UI", "Copywriting Friendly"],
+    title: "Design to Code Engineering & Micro Interactions",
+    tags: ["Figma", "Pixel Perfect UI", "Responsive Design", "WCAG Accessibility"],
     description:
-      "Crafting high converting promotional pages and business profiles focused on clean typography, lightning fast performance, and modern aesthetics",
+      "Bridging product design and production code with obsessive attention to layout hierarchy, fluid mobile first responsiveness, and keyboard accessibility. Translating complex Figma prototypes into intuitive interfaces with smooth, purposeful interactions.",
   },
   {
     id: "03.",
-    title: "Figma to Code Pixel Perfect Slicing",
-    tags: ["Tailwind CSS", "Semantic HTML", "Component-Driven", "Clean Architecture"],
+    title: "API Integration & Real Time State Synchronization",
+    tags: ["REST APIs", "Async Data Fetching", "Optimistic UI", "Error Boundaries"],
     description:
-      "Translating Figma design interfaces into pixel perfect, fully responsive, and maintainable frontend code using Tailwind CSS",
+      "Connecting frontend applications cleanly with backend services (such as Python, Golang and Node.js APIs). Experienced in handling complex asynchronous workflows, optimistic UI updates, loading skeletons, and resilient error recovery for seamless user journeys.",
   },
   {
     id: "04.",
-    title: "E-Commerce & Digital Ordering System",
-    tags: ["Product Catalog", "Cart System", "Digital Menu", "Checkout Flow"],
+    title: "AI Powered Interfaces & Interactive Workflows",
+    tags: ["LLM Integration", "Streaming UI", "Web Speech API", "Prompt Workflows"],
     description:
-      "Developing seamless product catalogs, cafe/restaurant digital menus, shopping carts, and intuitive online ordering experiences",
+      "Building modern frontend interfaces for AI driven tools and media automation workflows. Skilled in handling streaming responses, real time audio/video processing dashboards, and intuitive controls that make AI features effortless for end users.",
   },
   {
     id: "05.",
-    title: "Web3 Frontend Integration",
-    tags: ["Wallet Connection", "Smart Contract Calls", "ethers.js / wagmi", "DApp UI"],
+    title: "Web Performance, Core Web Vitals & Technical SEO",
+    tags: ["Lighthouse 95+", "SSR / SSG", "Bundle Optimization", "Semantic HTML"],
     description:
-      "Designing responsive Web3 interfaces seamlessly connected to smart contracts, wallet integrations, and decentralized ecosystems",
-  },
-  {
-    id: "06.",
-    title: "Performance & SEO Optimization",
-    tags: ["Core Web Vitals", "On-Page SEO", "Fast Image Load", "SSR & SSG"],
-    description:
-      "Optimizing load speeds, cross device responsiveness, and clean code architecture for superior Core Web Vitals and search engine indexing",
+      "Optimizing rendering pipelines, asset delivery, and Server Side Rendering (SSR) to eliminate layout shifts and achieve sub second load times. Implementing semantic markup and structured metadata to maximize search visibility and cross device speed.",
   },
 ];
 

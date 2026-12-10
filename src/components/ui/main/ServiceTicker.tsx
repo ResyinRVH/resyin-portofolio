@@ -4,13 +4,13 @@ import React from "react";
 import { motion } from "framer-motion";
 
 const services = [
-  "Landing Page",
-  "Dashboard",
-  "Web3",
-  "SaaS",
-  "POS",
-  "Digital Menu",
-  "E-Commerce",
+  "React & Next.js",
+  "TypeScript",
+  "Design Systems",
+  "Tailwind CSS",
+  "REST API Integration",
+  "Core Web Vitals",
+  "AI Interfaces",
 ];
 
 const tickerItems = [...services, ...services];
@@ -22,7 +22,7 @@ export const ServiceTicker: React.FC = () => {
 
         <div className="shrink-0 flex items-center pr-6 sm:pr-8 ">
           <p className="text-[11px] sm:text-2xl font-semibold text-white leading-snug tracking-wide">
-            Service
+            Core Stack
           </p>
         </div>
 

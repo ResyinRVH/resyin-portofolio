@@ -3,10 +3,10 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const navLinks = [
   { name: "Home", href: "#home" },
-  { name: "Service", href: "#service" },
   { name: "Project", href: "#project" },
   { name: "About", href: "#about" },
   { name: "Contact", href: "#contact" },
@@ -39,7 +39,7 @@ export const Navbar: React.FC = () => {
               window.history.replaceState(
                 null,
                 "",
-                currentId === "home" ? window.location.pathname : newHash
+                currentId === "home" ? window.location.pathname : newHash,
               );
             }
           }
@@ -48,7 +48,7 @@ export const Navbar: React.FC = () => {
       {
         rootMargin: "-30% 0px -50% 0px",
         threshold: 0,
-      }
+      },
     );
 
     sections.forEach((section) => observer.observe(section));
@@ -71,7 +71,7 @@ export const Navbar: React.FC = () => {
 
   const handleNavClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
-    href: string
+    href: string,
   ) => {
     e.preventDefault();
     setIsMobileMenuOpen(false);
@@ -84,7 +84,7 @@ export const Navbar: React.FC = () => {
       window.history.replaceState(
         null,
         "",
-        targetId === "home" ? window.location.pathname : href
+        targetId === "home" ? window.location.pathname : href,
       );
     }
   };
@@ -92,10 +92,11 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 sm:px-10 lg:px-40 transition-all duration-300 ${isScrolled || isMobileMenuOpen
-          ? "bg-[#0c0d0f]/90 backdrop-blur-md py-4 shadow-lg"
-          : "bg-transparent py-5 sm:py-6"
-          }`}
+        className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 sm:px-10 lg:px-40 transition-all duration-300 ${
+          isScrolled || isMobileMenuOpen
+            ? "bg-[#0c0d0f]/90 backdrop-blur-md py-4 shadow-lg"
+            : "bg-transparent py-5 sm:py-6"
+        }`}
       >
         <Link
           href="#home"
@@ -128,7 +129,11 @@ export const Navbar: React.FC = () => {
             );
           })}
         </nav>
-
+        <Button 
+        onClick={() => window.open("/Resyin_CV.pdf", "_blank")}
+            size="lg"
+            className=" bg-[#E5E800] text-black hover:bg-[#85e236] px-5"
+            >Download CV</Button>
         <button
           type="button"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -144,10 +149,11 @@ export const Navbar: React.FC = () => {
       </header>
 
       <div
-        className={`fixed inset-0 z-40 bg-[#0c0d0f]/95 backdrop-blur-xl md:hidden transition-all duration-300 flex flex-col justify-center px-8 ${isMobileMenuOpen
-          ? "opacity-100 pointer-events-auto"
-          : "opacity-0 pointer-events-none"
-          }`}
+        className={`fixed inset-0 z-40 bg-[#0c0d0f]/95 backdrop-blur-xl md:hidden transition-all duration-300 flex flex-col justify-center px-8 ${
+          isMobileMenuOpen
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none"
+        }`}
       >
         <nav className="flex flex-col items-center gap-7">
           {navLinks.map((link) => {

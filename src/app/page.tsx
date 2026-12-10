@@ -31,7 +31,6 @@ export default function Home() {
     <main className="min-h-screen bg-[#0c0d0f] text-white selection:bg-[#72cf24] selection:text-black">
       <Navbar />
       <Hero />
-      <Services />
       <Projects />
       <About />
       <Contact />

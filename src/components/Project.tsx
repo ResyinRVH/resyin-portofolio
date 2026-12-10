@@ -2,9 +2,9 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
-import { ProjectCard, ProjectItem } from "@/ui/ProjectCard";
+import { ProjectCard, ProjectItem } from "@/components/ui/main/ProjectCard";
 
-const categories = ["All", "Saas", "Landing Page", "Web3", "Dashboard"] as const;
+const categories = ["All", "Saas", "E-Commerce", "Landing Page", "Web3", "Dashboard"] as const;
 type CategoryType = (typeof categories)[number];
 
 const projectData: ProjectItem[] = [
@@ -21,6 +21,34 @@ const projectData: ProjectItem[] = [
     category: "Landing Page",
     image: "/aura-roast.webp",
     liveUrl: "https://aura-roast-coffee.vercel.app/",
+  },
+  {
+    id: "3",
+    title: "UI/UX Sales Analytics Dashboard",
+    category: "Dashboard",
+    image: "/Dashboard.webp",
+    liveUrl: "",
+  },
+  {
+    id: "4",
+    title: "UI/UX E-Commerce Gaming Store",
+    category: "E-Commerce",
+    image: "/E-Commerce.webp",
+    liveUrl: "",
+  },
+  {
+    id: "5",
+    title: "Creator Studio is Auto Clip for Creator or clipper",
+    category: "Saas",
+    image: "/Creator.webp",
+    liveUrl: "",
+  },
+  {
+    id: "6",
+    title: "UI/UX Transvoix is a Saas voice translation",
+    category: "Saas",
+    image: "/Transvox.webp",
+    liveUrl: "",
   },
 ];
 
@@ -82,7 +110,7 @@ export const Projects: React.FC = () => {
           <h2 className="text-3xl sm:text-5xl font-bold tracking-tight max-w-2xl leading-tight">
             Projects that reflect my{" "}
             <span className="bg-gradient-to-r from-[#72cf24] to-[#E5E800] bg-clip-text text-transparent">
-              expertise and vision
+              expertise
             </span>
           </h2>
 

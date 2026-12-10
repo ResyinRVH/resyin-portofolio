@@ -2,10 +2,11 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { Button } from "@/ui/Button";
-import { TagAbout } from "@/ui/TagAbout";
+import { Button } from "@/components/ui/button";
+import { TagAbout } from "@/components/ui/main/TagAbout";
 
 interface AboutProps {
   photoSrc?: string;
@@ -47,7 +48,9 @@ const photoVariants: Variants = {
   },
 };
 
-export const About: React.FC<AboutProps> = ({ photoSrc = "/Profile3.webp" }) => {
+export const About: React.FC<AboutProps> = ({
+  photoSrc = "/Profile3.webp",
+}) => {
   return (
     <section
       id="about"
@@ -117,19 +120,20 @@ export const About: React.FC<AboutProps> = ({ photoSrc = "/Profile3.webp" }) => 
               className="text-base sm:text-lg text-neutral-300 leading-relaxed mb-6 font-normal transform-gpu"
             >
               Hey there! I&apos;m{" "}
-              <span className="text-white font-semibold">Resyin</span>, a Frontend
-              Developer passionate about turning ideas into high performance,
-              pixel perfect digital experiences.
+              <span className="text-white font-semibold">Resyin</span>, a
+              Frontend Developer passionate about turning ideas into high
+              performance, pixel perfect digital experiences.
             </motion.p>
 
             <motion.p
               variants={fadeUpVariants}
               className="text-base sm:text-lg text-neutral-300 leading-relaxed mb-8 transform-gpu"
             >
-              I specialize in bridging the gap between modern design and scalable
-              engineering. Whether building modern SaaS dashboards, interactive
-              Web3 interfaces, or conversion driven landing pages, I focus on
-              aesthetics, smooth interactions, and clean code architecture.
+              I specialize in bridging the gap between modern design and
+              scalable engineering. Whether building modern SaaS dashboards,
+              interactive Web3 interfaces, or conversion driven landing pages, I
+              focus on aesthetics, smooth interactions, and clean code
+              architecture.
             </motion.p>
 
             <motion.div
@@ -151,9 +155,10 @@ export const About: React.FC<AboutProps> = ({ photoSrc = "/Profile3.webp" }) => 
                 transition={{ duration: 0.15 }}
               >
                 <Button
-                  variant="primary"
-                  href="#contact"
-                  className="gap-2 px-7 py-3 text-sm font-bold active:scale-95 transition-transform"
+                  nativeButton={false}
+                  render={<Link href="#contact" />}
+                  size="lg"
+                  className="bg-[#E5E800] text-black hover:bg-[#85e236] px-5"
                 >
                   <span>Let&apos;s Work Together</span>
                   <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
@@ -166,8 +171,12 @@ export const About: React.FC<AboutProps> = ({ photoSrc = "/Profile3.webp" }) => 
               >
                 <Button
                   variant="secondary"
-                  href="https://github.com/ResyinRVH"
-                  className="gap-2 px-6 py-3 text-sm font-semibold active:scale-95 transition-transform"
+                  onClick={() =>
+                    window.open("https://github.com/ResyinRVH", "_blank")
+                  }
+                  size="lg"
+                  className="text-sm font-semibold active:scale-95 transition-transform px-5"
+                  
                 >
                   <span>Explore GitHub</span>
                 </Button>

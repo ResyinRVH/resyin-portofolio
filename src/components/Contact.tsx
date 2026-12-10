@@ -3,8 +3,8 @@
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
-import { Button } from "@/ui/Button";
-import { SocialLinks } from "@/ui/SocialLink";
+import { Button } from "@/components/ui/button";
+import { SocialLinks } from "@/components/ui/main/SocialLink";
 
 const cardVariants: Variants = {
     hidden: { opacity: 0, y: 24, scale: 0.98 },
@@ -75,9 +75,8 @@ export const Contact: React.FC = () => {
                             className="shrink-0 transform-gpu"
                         >
                             <Button
-                                variant="primary"
-                                href="mailto:resyin9b@gmail.com"
-                                className="gap-2.5 px-8 py-4 text-sm font-bold shadow-[0_0_25px_rgba(114,207,36,0.3)] hover:shadow-[0_0_35px_rgba(229,232,0,0.5)] active:scale-95 transition-all"
+                                onClick={() => window.open("mailto:resyin9b@gmail.com", "_blank")}
+                                className="bg-[#E5E800] text-black hover:bg-[#85e236] px-5"
                             >
                                 <span>Say Hello</span>
                                 <ArrowUpRight className="w-4 h-4 stroke-[2.5] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 active:translate-x-0.5 active:-translate-y-0.5" />
