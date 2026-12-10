@@ -232,7 +232,10 @@ export const Projects: React.FC = () => {
                 <Card className="flex flex-col h-full overflow-hidden">
                   <img
                     src={project.image}
-                    alt="Event cover"
+                    alt="Project Image"
+                    fetchPriority="high"
+                    loading="eager"
+                    decoding="async"
                     className="relative z-20 aspect-video w-full object-cover"
                   />
                   <CardHeader>
