@@ -33,7 +33,7 @@ const projectData: ProjectItem[] = [
     id: "4",
     title: "UI/UX E-Commerce Gaming Store",
     category: "E-Commerce",
-    image: "/E-Commerce.webp",
+    image: "/E-commerce.webp",
     liveUrl: "",
   },
   {
